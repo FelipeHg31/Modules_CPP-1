@@ -1,107 +1,125 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=CPP+Module+01&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" alt="CPP Module 01" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=CPP+Modules+00-04&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" alt="CPP Modules 00-04" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2500&pause=700&color=2F81F7&center=true&vCenter=true&width=550&lines=Memory+allocation+in+C%2B%2B;Pointers+%7C+References+%7C+Classes;42+Madrid+%7C+C%2B%2B" alt="CPP Module 01" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2500&pause=700&color=2F81F7&center=true&vCenter=true&width=600&lines=Aprendiendo+C%2B%2B+desde+cero;Programaci%C3%B3n+orientada+a+objetos;42+Madrid+%7C+C%2B%2B+Modules+00-04" alt="CPP Modules 00-04" />
 
 </div>
 
 📖 Descripción
 
-Proyecto CPP Module 01 del cursus de 42, centrado en introducir conceptos fundamentales de C++ y profundizar en la gestión de memoria, los punteros, las referencias y la programación orientada a objetos.
+Repositorio que reúne los proyectos CPP Module 00 hasta CPP Module 04 del cursus de 42.
 
-A través de diferentes ejercicios se trabaja con memoria dinámica, arrays de objetos, referencias, clases y manipulación de archivos.
+Estos módulos introducen progresivamente el lenguaje C++ y sus principales características, desde los fundamentos de la programación hasta conceptos más avanzados de programación orientada a objetos.
+
+A lo largo de los diferentes ejercicios se trabajan clases, memoria, referencias, polimorfismo, herencia, interfaces y otras herramientas fundamentales de C++.
 
 🧠 Conceptos principales
-Memoria dinámica: reserva y liberación mediante new y delete.
-Punteros: manejo de direcciones de memoria.
-Referencias: alias de variables y objetos existentes.
-Clases: introducción a la programación orientada a objetos.
-Strings: manipulación de cadenas de texto.
-Streams: lectura y escritura de archivos.
-📂 Ejercicios
-ex00 - BraiiiiiiinnnzzzZ
+Clases y objetos: introducción a la programación orientada a objetos.
+Encapsulación: atributos privados, públicos y protegidos.
+Memoria: gestión de memoria dinámica mediante new y delete.
+Referencias y punteros: manipulación de objetos y direcciones de memoria.
+Constructores y destructores: gestión del ciclo de vida de los objetos.
+Sobrecarga: operadores y funciones.
+Herencia: reutilización y extensión de clases.
+Polimorfismo: comportamiento dinámico de los objetos.
+Clases abstractas e interfaces: diseño de estructuras reutilizables.
+📂 Módulos
+CPP Module 00 - Introducción a C++
 
-Introducción a la creación de objetos mediante memoria estática y dinámica.
+Primer contacto con el lenguaje y sus fundamentos.
 
-Creación de objetos con new.
-Diferencias entre stack y heap.
-Gestión del ciclo de vida de los objetos.
-Liberación de memoria.
-ex01 - Moar brainz!
+Namespaces.
+Clases y objetos.
+Funciones miembro.
+Streams de entrada y salida.
+Listas de inicialización.
+static y const.
+CPP Module 01 - Memory allocation
 
-Creación de un array dinámico de objetos.
+Gestión de memoria y manipulación de objetos.
 
-Reserva de memoria mediante new[].
-Inicialización de arrays de objetos.
-Gestión de memoria dinámica.
-Liberación mediante delete[].
-ex02 - HI THIS IS BRAIN
+Memoria dinámica.
+Punteros y referencias.
+Uso de new y delete.
+Arrays dinámicos.
+Switch statements.
+Manipulación de archivos.
+CPP Module 02 - Ad-hoc polymorphism
 
-Introducción a los punteros y las referencias.
+Introducción al polimorfismo ad-hoc y a la sobrecarga de operadores.
 
-Diferencias entre punteros y referencias.
-Obtención de direcciones de memoria.
-Acceso a variables mediante referencias.
-Manipulación de datos mediante punteros.
-ex03 - Unnecessary violence
+Polimorfismo ad-hoc.
+Sobrecarga de operadores.
+Clases canónicas.
+Números en punto fijo.
+Constructores y operadores de asignación.
+CPP Module 03 - Inheritance
 
-Introducción a las clases y a las relaciones entre objetos.
+Trabajo con herencia y reutilización de código.
 
-Creación de clases.
-Uso de atributos privados.
-Relaciones entre objetos.
-Uso de referencias y punteros como atributos.
-ex04 - Sed is for losers
+Herencia de clases.
+Clases base y derivadas.
+Herencia múltiple.
+Herencia virtual.
+Jerarquías de clases.
+CPP Module 04 - Subtype polymorphism
 
-Manipulación de archivos y cadenas de texto.
+Introducción al polimorfismo de subtipo y a las clases abstractas.
 
-Lectura de archivos con std::ifstream.
-Escritura de archivos con std::ofstream.
-Manipulación de std::string.
-Búsqueda y sustitución de texto.
-Gestión de archivos y errores.
+Polimorfismo de subtipo.
+Funciones virtuales.
+Clases abstractas.
+Interfaces.
+Clases derivadas.
+Casting de tipos.
+Gestión de objetos mediante punteros y referencias.
 ⚙️ Compilación
+
+Cada módulo y ejercicio dispone de su propio Makefile.
+
 bash
-make        # Compila el ejercicio
-make clean  # Elimina los archivos objeto
-make fclean # Elimina objetos y ejecutables
-make re     # Recompila desde cero
+cd CPP00/ex00
+make
+
+# Limpiar archivos objeto
+make clean
+
+# Eliminar objetos y ejecutables
+make fclean
+
+# Recompilar desde cero
+make re
+
+
+Los nombres de las carpetas pueden variar según la organización del repositorio.
 
 🚀 Uso
 
-Cada ejercicio dispone de su propio directorio.
+Para ejecutar un ejercicio:
 
 bash
-cd ex00
+cd CPP00/ex00
 make
-./zombie
+./megaphone
 
 
-Para ejecutar otro ejercicio:
-
-bash
-cd ex01
-make
-./moar_brainz
-
-
-El nombre del ejecutable dependerá del ejercicio correspondiente.
+Cada ejercicio tiene su propio ejecutable y sus correspondientes instrucciones de ejecución.
 
 🛠️ Tecnologías utilizadas
 C++ – Lenguaje de programación.
 g++ – Compilador.
 Makefile – Automatización de la compilación.
 Git – Control de versiones.
-🎯 Objetivo del módulo
+🎯 Objetivo del proyecto
 
-Comprender los fundamentos de C++ y aprender a gestionar correctamente la memoria, los punteros, las referencias y los objetos.
+Aprender y consolidar los fundamentos de C++ mediante una progresión de ejercicios prácticos, desarrollando una comprensión sólida de la programación orientada a objetos.
 
-Este módulo constituye una base fundamental para avanzar en la programación orientada a objetos y afrontar los siguientes módulos de C++ del cursus de 42.
+Los módulos CPP 00 a CPP 04 constituyen la base para afrontar proyectos más complejos dentro del cursus de 42.
 
 <div align="center">
 
-42 Madrid | C++ | CPP Module 01
+42 Madrid | C++ | CPP Modules 00-04
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=90&section=footer" width="100%" alt="" />
 
